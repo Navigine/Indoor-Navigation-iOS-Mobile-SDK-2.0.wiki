@@ -114,7 +114,7 @@ value, route event type.
 
 **[[Class NCLocationInfo|Class-NCLocationInfo]]** contains location info parameters: identifier, name, version.
 
-**[[Class NCBitmapRegionDecoder|Class-NCBitmapRegionDecoder]]** is used for getting `` from bytes array.
+**[[Class NCBitmapRegionDecoder|Class-NCBitmapRegionDecoder]]** is used for getting `UIImage` from bytes array.
 
 # Useful links
 
