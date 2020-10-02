@@ -5,8 +5,7 @@ and their public fields and methods which provide the following functionality:
  * automatically downloading location maps from the server;
  * indoor device navigation;
  * building routes between the two or more points within the location;
- * showing advertising notifications;
- * working in background mode.
+ * showing advertising notifications.
 
 # Navigine SDK classes with some description
 
