@@ -9,7 +9,7 @@ and their public fields and methods which provide the following functionality:
 
 # Navigine SDK classes with some description
 
-The following API can be used for building your own Android apps using our
+The following API can be used for building your own iOS apps using our
 Navigation library.
 
 ## Navigine Sdk
@@ -134,7 +134,7 @@ value, route event type.
 
 **[[Class LocationInfo|Class-LocationInfo]]** contains location info parameters: identifier, name, version.
 
-**[[Class BitmapRegionDecoder|Class-BitmapRegionDecoder]]** is used for getting `android.graphics.Bitmap` from bytes array.
+**[[Class BitmapRegionDecoder|Class-BitmapRegionDecoder]]** is used for getting `UIImage` from bytes array.
 
 # System requirements
 
