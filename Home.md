@@ -14,127 +14,113 @@ Navigation library.
 
 ## Navigine Sdk
 
-**[[Class NavigineSdk|Class-NavigineSdk]]** is the main class of Navigation
+**[[Class NCNavigineSdk|Class-NCNavigineSdk]]** is the main class of Navigation
 library. It contains a list of static functions for initializing library, and 
 list of functions for getting access to the managers, each of which will provide
 different opportunities for working with SDK.
 
 ## Managers
 
-**[[Class LocationListManager|Class-LocationListManager]]** is used for working with the list of locations. 
-It provides public function for adding and removing [[LocationListListener|Class-LocationListListener]] callback.
+**[[Class NCLocationListManager|Class-NCLocationListManager]]** is used for working with the list of locations. 
+It provides public function for adding and removing [[NCLocationListListener|Class-NCLocationListListener]] callback.
 
-**[[Class LocationManager|Class-LocationManager]]** is used for working with Location. It
+**[[Class NCLocationManager|Class-NCLocationManager]]** is used for working with NCLocation. It
 loads location, keeps it up to date with the server version, and provides public functions 
-for adding [[LocationListener|Class-LocationListener]] callback and for setting current location.
+for adding [[NCLocationListener|Class-NCLocationListener]] callback and for setting current location.
 
-**[[Class NavigationManager|Class-NavigationManager]]** is used for working with position. It provides public functions for starting and stopping log recording, and for adding [[PositionListener|Class-PositionListener]] callback which will notify about new position.
+**[[Class NCNavigationManager|Class-NCNavigationManager]]** is used for working with position. It provides public functions for starting and stopping log recording, and for adding [[NCPositionListener|Class-NCPositionListener]] callback which will notify about new position.
 
-**[[Class RouteManager|Class-RouteManager]]** is used for working with routes and user position. It depends from NavigationManager and provides public functions for making route, setting target position, adding [[RouteListener|Class-RouteListener]] callback which will provide updated paths up to your target point, etc.
+**[[Class NCRouteManager|Class-NCRouteManager]]** is used for working with routes and user position. It depends from NavigationManager and provides public functions for making route, setting target position, adding [[NCRouteListener|Class-NCRouteListener]] callback which will provide updated paths up to your target point, etc.
 
-**[[Class ZoneManager|Class-ZoneManager]]** is used for working with the zones. It provides public function for adding [[ZoneListener|Class-ZoneListener]] callback which will notify about entering or leaving zones.
+**[[Class NCZoneManager|Class-NCZoneManager]]** is used for working with the zones. It provides public function for adding [[NCZoneListener|Class-NCZoneListener]] callback which will notify about entering or leaving zones.
 
-**[[Class NotificationManager|Class-NotificationManager]]** is used for working with the notifications. It provides public function for adding 
-[[NotificationListener|Class-NotificationListener]] callback which will notify after seeing the beacon with some notification.
+**[[Class NCNotificationManager|Class-NCNotificationManager]]** is used for working with the notifications. It provides public function for adding 
+[[NCNotificationListener|Class-NCNotificationListener]] callback which will notify after seeing the beacon with some notification.
 
-**[[Class MeasurementManager|Class-MeasurementManager]]** is used for working with the sensors and signals. It contains public functions for adding [[MeasurementListener|Class-MeasurementListener]] which will provide  the current signals and sensors data.
+**[[Class NCMeasurementManager|Class-NCMeasurementManager]]** is used for working with the sensors and signals. It contains public functions for adding [[NCMeasurementListener|Class-NCMeasurementListener]] which will provide  the current signals and sensors data.
 
-**[[Class LocationEditManager|Class-LocationEditManager]]** is used for editing [[Location|Class-Location]] elements and uploading changes to the server. It provides public functions for editing most of the transmitters, uploading changes, and adding [[LocationEditListener|Class-LocationEditListener]] callback which will notify about location changes and uploading statuses.
+**[[Class NCLocationEditManager|Class-NCLocationEditManager]]** is used for editing [[NCLocation|Class-NCLocation]] elements and uploading changes to the server. It provides public functions for editing most of the transmitters, uploading changes, and adding [[NCLocationEditListener|Class-NCLocationEditListener]] callback which will notify about location changes and uploading statuses.
 
-**[[Class ResourceManager|Class-ResourceManager]]** provides public functions for working with the images, user events and files, working with recorded logs.
+**[[Class NCResourceManager|Class-NCResourceManager]]** provides public functions for working with the images, user events and files, working with recorded logs.
 
 ## Location elements
 
-**[[Class Location|Class-Location]]** contains location parameters: identifier,
+**[[Class NCLocation|Class-NCLocation]]** contains location parameters: identifier,
 name, version, a list of sublocations, etc.
 
-**[[Class Sublocation|Class-Sublocation]]** contains sublocation parameters:
+**[[Class NCSublocation|Class-NCSublocation]]** contains sublocation parameters:
 identifier, name, width, height, list of transmitters of all types, etc.
 
-**[[Class Category|Class-Category]]** contains category parameters: identifier,
+**[[Class NCCategory|Class-NCCategory]]** contains category parameters: identifier,
 name and image id.
 
-**[[Class Venue|Class-Venue]]** contains venue parameters: identifier, 
+**[[Class NCVenue|Class-NCVenue]]** contains venue parameters: identifier, 
 name, major, phone, description, point, etc.
 
-**[[Class Zone|Class-Zone]]** contains zone parameters: identifier, 
+**[[Class NCZone|Class-NCZone]]** contains zone parameters: identifier, 
 name, uuid, guid, alias, point, etc.
 
 #### Transmitters
 
-  * **[[Class Beacon|Class-Beacon]]** contains beacon parameters: name, major, minor, uuid, power, point, etc.
+  * **[[Class NCBeacon|Class-NCBeacon]]** contains beacon parameters: name, major, minor, uuid, power, point, etc.
 
-  * **[[Class Eddystone|Class-Eddystone]]** contains eddystone parameters: name, namespace id, instance id, power, point, etc.
+  * **[[Class NCEddystone|Class-NCEddystone]]** contains eddystone parameters: name, namespace id, instance id, power, point, etc.
 
-  * **[[Class Wifi|Class-Wifi]]** contains wifi parameters: name, uuid, point, etc.
+  * **[[Class NCWifi|Class-NCWifi]]** contains wifi parameters: name, uuid, point, etc.
 
 ## Location View classes
 
-**[[Class LocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
+**[[Class NCLocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
-**[[Class CircleMapObject|Class-CircleMapObject]]** is used for displaying the circle objects on map with different styles.
+**[[Class NCCircleMapObject|Class-NCCircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
-**[[Class LineMapObject|Class-LineMapObject]]** is used for displaying the poly-line objects on map with different styles.
+**[[Class NCLineMapObject|Class-NCLineMapObject]]** is used for displaying the poly-line objects on map with different styles.
 
-**[[Class TextureMapObject|Class-TextureMapObject]]** is used for displaying the image objects on map with different styles.
-
-**[[Class TouchInput|Class-TouchInput]]** is used for interacting with gestures and touches.
-
-## Gesture and touch interfaces
-
-**[[PanResponder|Interface-PanResponder]]** interface is used for notifying about scrolling on screen and fling.
-
-**[[ScaleResponder|Interface-ScaleResponder]]** interface is used for notifying about zooming in and out.
-
-**[[LongPressResponder|Interface-LongPressResponder]]** interface is used for notifying about long press.
-
-**[[DoubleTapResponder|Interface-DoubleTapResponder]]** interface is used for notifying about double press.
-
-**[[TapResponder|Interface-TapResponder]]** interface is used for notifying about tap on the screen.
+**[[Class NCTextureMapObject|Class-NCTextureMapObject]]** is used for displaying the image objects on map with different styles.
 
 ## Listeners
 
-**[[LocationListListener|Class-LocationListListener]]** is used for notifying user about new [[LocationInfo|Class-LocationInfo]] list loaded from server.
+**[[NCLocationListListener|Class-NCLocationListListener]]** is used for notifying user about new [[NCLocationInfo|Class-NCLocationInfo]] list loaded from server.
 
-**[[LocationListener|Class-LocationListener]]** is used for notifying user after successfully setting the [[Location|Class-Location]].
+**[[NCLocationListener|Class-NCLocationListener]]** is used for notifying user after successfully setting the [[NCLocation|Class-NCLocation]].
 
-**[[PositionListener|Class-PositionListener]]** is used for notifying user after the [[Position|Class-Position]] will be changed.
+**[[NCPositionListener|Class-NCPositionListener]]** is used for notifying user after the [[NCPosition|Class-NCPosition]] will be changed.
 
-**[[RouteListener|Class-RouteListener]]** is used for notifying user after the new [[RoutePaths|Class-RoutePath]] will be calculated for the current target point.
+**[[NCRouteListener|Class-NCRouteListener]]** is used for notifying user after the new [[NCRoutePaths|Class-NCRoutePath]] will be calculated for the current target point.
 
-**[[ZoneListener|Class-ZoneListener]]** is used for notifying user after the [[Zone|Class-Zone]] will be entered or leaved.
+**[[NCZoneListener|Class-NCZoneListener]]** is used for notifying user after the [[NCZone|Class-NCZone]] will be entered or leaved.
 
-**[[NotificationListener|Class-NotificationListener]]** is used for notifying user after the [[Notification|Class-Notification]] will be handled from some beacon.
+**[[NCNotificationListener|Class-NCNotificationListener]]** is used for notifying user after the [[NCNotification|Class-NCNotification]] will be handled from some beacon.
 
-**[[LocationEditListener|Class-LocationEditListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
+**[[NCLocationEditListener|Class-NCLocationEditListener]]** is used for notifying user after the [[NCLocation|Class-NCLocation]] will be changed or its changes will be uploaded.
 
-**[[MeasurementListener|Class-MeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
+**[[NCMeasurementListener|Class-NCMeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
 
-**[[ResourceListener|Class-ResourceListener]]** is used for notifying when the image is loaded or failed.
+**[[NCResourceListener|Class-NCResourceListener]]** is used for notifying when the image is loaded or failed.
 
-**[[ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
+**[[NCResourceUploadListener|Class-NCResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
 
 ## Secondary classes
 
-**[[Class Notification|Class-Notification]]** contains notification parameters: identifier, 
+**[[Class NCNotification|Class-NCNotification]]** contains notification parameters: identifier, 
 title, content and image id.
 
-**[[Class Position|Class-Position]]** contains position parameters: identifier, 
-point, time, list of [[RoutePaths|Class-RoutePath]], etc.
+**[[Class NCPosition|Class-NCPosition]]** contains position parameters: identifier, 
+point, time, list of [[NCRoutePaths|Class-NCRoutePath]], etc.
 
-**[[Class Image|Class-Image]]** contains image parameters and could be used for getting Bitmap: data, width, height.
+**[[Class NCImage|Class-NCImage]]** contains image parameters and could be used for getting Bitmap: data, width, height.
 
-**[[Class RoutePath|Class-RoutePath]]** contains route path parameters: length, 
-list of [[RouteEvents|Class-RouteEvent]], list of [[LocationPoints|Class-LocationPoint]].
+**[[Class NCRoutePath|Class-NCRoutePath]]** contains route path parameters: length, 
+list of [[NCRouteEvents|Class-NCRouteEvent]], list of [[NCLocationPoints|Class-NCLocationPoint]].
 
-**[[Class RouteEvent|Class-RouteEvent]]** contains route event parameters: distance, 
+**[[Class NCRouteEvent|Class-NCRouteEvent]]** contains route event parameters: distance, 
 value, route event type.
 
-**[[Class LocationPoint|Class-LocationPoint]]** contains location point parameters: location id, sublocation id, point.
+**[[Class NCLocationPoint|Class-NCLocationPoint]]** contains location point parameters: location id, sublocation id, point.
 
-**[[Class LocationInfo|Class-LocationInfo]]** contains location info parameters: identifier, name, version.
+**[[Class NCLocationInfo|Class-NCLocationInfo]]** contains location info parameters: identifier, name, version.
 
-**[[Class BitmapRegionDecoder|Class-BitmapRegionDecoder]]** is used for getting `UIImage` from bytes array.
+**[[Class NCBitmapRegionDecoder|Class-NCBitmapRegionDecoder]]** is used for getting `UIImage` from bytes array.
 
 # System requirements
 
