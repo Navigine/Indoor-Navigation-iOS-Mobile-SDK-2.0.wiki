@@ -108,6 +108,11 @@ title, content and image id.
 **[[Class NCPosition|Class-NCPosition]]** contains position parameters: identifier, 
 point, time, list of [[NCRoutePaths|Class-NCRoutePath]], etc.
 
+**[[Class NCSignalMeasurement|Class-NCSignalMeasurement]]** contains signal parameters: identifier, 
+type, rssi and distance.
+
+**[[Class NCSensorMeasurement|Class-NCSensorMeasurement]]** contains sensor parameters: type and its values.
+
 **[[Class NCImage|Class-NCImage]]** contains image parameters and could be used for getting Bitmap: data, width, height.
 
 **[[Class NCRoutePath|Class-NCRoutePath]]** contains route path parameters: length, 
