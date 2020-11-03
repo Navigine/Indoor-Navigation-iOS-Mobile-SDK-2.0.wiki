@@ -152,9 +152,9 @@ Do not forget to set your User Hash and server before getting the instance of NC
 ```Objective-C
 ...
 
-  NavigineSdk.setUserHash( /* Your User Hash*/ );
-  NavigineSdk.setServer( /* Server Url */ );
-  var mNavigineSdk = NavigineSdk.getInstance();
+  NCNavigineSdk.setUserHash( /* Your User Hash*/ );
+  NCNavigineSdk.setServer( /* Server Url */ );
+  var mNavigineSdk = NCNavigineSdk.getInstance();
   
   var mLocationListManager = mNavigineSdk.getLocationListManager();
   var mLocationManager     = mNavigineSdk.getLocationManager();
