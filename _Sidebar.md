@@ -36,6 +36,8 @@
  * [[NCResourceUploadListener|Class-NCResourceUploadListener]]
  * [[NCNotification|Class-NCNotification]]
  * [[NCPosition|Class-NCPosition]]
+ * [[NCSignalMeasurement|Class-NCSignalMeasurement]]
+ * [[NCSensorMeasurement|Class-NCSensorMeasurement]]
  * [[NCImage|Class-NCImage]]
  * [[NCRoutePath|Class-NCRoutePath]]
  * [[NCRouteEvent|Class-NCRouteEvent]]
