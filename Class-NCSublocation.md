@@ -29,8 +29,6 @@ Referenced from: [[NCLocation|Class-NCLocation]].
 
 @property (nonatomic, readonly) float azimuth;
 
-@property (nonatomic, nonnull, readonly) NCGlobalPoint * originPoint;
-
 @property (nonatomic, nonnull, readonly) NSArray<NCBeacon *> * beacons;
 
 @property (nonatomic, nonnull, readonly) NSArray<NCEddystone *> * eddystones;
