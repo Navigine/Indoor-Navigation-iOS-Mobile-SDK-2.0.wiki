@@ -4,6 +4,34 @@ using [[NCLocationListeners'|class-NCLocationListener]] callback, when the locat
 
 Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 
+```Objective-C
+@interface NCLocation : NSObject
+
+- (nullable NCElevationGraph *)getElevationGraph:(nonnull NSString *)tag;
+
+- (nonnull NSArray<NSString *> *)getGraphTags;
+
+- (nullable NCSublocation *)getSublocationById:(int32_t)id;
+
+- (nullable NCCategory *)getCategoryById:(int32_t)id;
+
+@property (nonatomic, readonly) int32_t id;
+
+@property (nonatomic, readonly) int32_t version;
+
+@property (nonatomic, nonnull, readonly) NSString * name;
+
+@property (nonatomic, nonnull, readonly) NSString * descript;
+
+@property (nonatomic, nonnull, readonly) NSArray<NCCategory *> * categories;
+
+@property (nonatomic, nonnull, readonly) NSArray<NCSublocation *> * sublocations;
+
+@property (nonatomic, readonly) BOOL isModified;
+
+@end
+```
+
 ## Public fields
 
 * `id` - location's id in personal account
