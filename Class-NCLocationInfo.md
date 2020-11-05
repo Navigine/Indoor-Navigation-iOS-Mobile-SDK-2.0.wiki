@@ -14,7 +14,6 @@ Referenced from: [[NCLocationListListener|Class-NCLocationListListener]].
 @end
 ```
 
-
 ## Public fields
 
 * `id` - location's id in personal account
