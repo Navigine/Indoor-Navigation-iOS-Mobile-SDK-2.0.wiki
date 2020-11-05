@@ -11,8 +11,6 @@ Referenced from: [[NCLocation|Class-NCLocation]].
 
 - (nonnull NCGlobalPoint *)localToGlobal:(nonnull NCLocationPoint *)localPoint;
 
-- (nullable NCGraph *)getGraph:(nonnull NSString *)tag;
-
 - (nullable NCVenue *)getVenueById:(int32_t)id;
 
 - (nullable NCZone *)getZoneById:(int32_t)id;
@@ -38,8 +36,6 @@ Referenced from: [[NCLocation|Class-NCLocation]].
 @property (nonatomic, nonnull, readonly) NSArray<NCEddystone *> * eddystones;
 
 @property (nonatomic, nonnull, readonly) NSArray<NCWifi *> * wifis;
-
-@property (nonatomic, nonnull, readonly) NSArray<NCReferencePoint *> * referencePoints;
 
 @property (nonatomic, nonnull, readonly) NSArray<NCVenue *> * venues;
 
