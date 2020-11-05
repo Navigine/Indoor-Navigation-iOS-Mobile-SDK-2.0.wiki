@@ -4,12 +4,6 @@ Referenced from: [[NCLocation|Class-NCLocation]], [[NCVenue|Class-NCVenue]].
 
 ```Objective-C
 @interface NCCategory : NSObject
-- (nonnull instancetype)initWithId:(int32_t)id
-                              name:(nonnull NSString *)name
-                           imageId:(nullable NSString *)imageId;
-+ (nonnull instancetype)categoryWithId:(int32_t)id
-                                  name:(nonnull NSString *)name
-                               imageId:(nullable NSString *)imageId;
 
 @property (nonatomic, readonly) int32_t id;
 
