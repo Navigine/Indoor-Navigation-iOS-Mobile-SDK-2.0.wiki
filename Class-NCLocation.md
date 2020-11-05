@@ -7,10 +7,6 @@ Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 ```Objective-C
 @interface NCLocation : NSObject
 
-- (nullable NCElevationGraph *)getElevationGraph:(nonnull NSString *)tag;
-
-- (nonnull NSArray<NSString *> *)getGraphTags;
-
 - (nullable NCSublocation *)getSublocationById:(int32_t)id;
 
 - (nullable NCCategory *)getCategoryById:(int32_t)id;
@@ -26,8 +22,6 @@ Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 @property (nonatomic, nonnull, readonly) NSArray<NCCategory *> * categories;
 
 @property (nonatomic, nonnull, readonly) NSArray<NCSublocation *> * sublocations;
-
-@property (nonatomic, readonly) BOOL isModified;
 
 @end
 ```
