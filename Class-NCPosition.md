@@ -2,7 +2,7 @@ NCPosition class is used for storing the route path between the two points on th
 
 Referenced from: [[NCPositionListener|Class-NCPositionListener]].
 
-```
+```Objective-C
 @interface NCPosition : NSObject
 
 @property (nonatomic, readonly, nonnull) NCPoint * point;
