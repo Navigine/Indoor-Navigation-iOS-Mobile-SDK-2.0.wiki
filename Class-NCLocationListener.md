@@ -2,7 +2,7 @@ NCLocationListener provides a callback to be invoked when [[NCLocationManager cl
 
 Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 
-```java
+```Objective-C
 @protocol NCLocationListener
 
 - (void)onLocationLoaded:(nullable NCLocation *)location;
