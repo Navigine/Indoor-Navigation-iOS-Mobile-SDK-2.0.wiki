@@ -36,7 +36,6 @@
  * [[NCResourceUploadListener|Class-NCResourceUploadListener]]
  * [[NCNotification|Class-NCNotification]]
  * [[NCPosition|Class-NCPosition]]
- * [[NCPolygon|Class-NCPolygon]]
  * [[NCSignalMeasurement|Class-NCSignalMeasurement]]
  * [[NCSensorMeasurement|Class-NCSensorMeasurement]]
  * [[NCImage|Class-NCImage]]
