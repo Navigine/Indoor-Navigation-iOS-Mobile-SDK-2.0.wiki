@@ -76,18 +76,18 @@ Function is used for getting circle map object at screen point.
 [[NCCircleMapObject class|class-NCCircleMapObject]] element.
 
 ### Function createCircleMapObject
-```java
+```Objective-C
 - (NCCircleMapObject *) createCircleMapObject;
 ```
 
 Function is used for creating circle map object and getting it.
 
 ##### Return value
-[[CircleMapObject class|class-CircleMapObject]] element, which could be modified by the user.
+[[NCCircleMapObject class|class-NCCircleMapObject]] element, which could be modified by the user.
 
 ### Function addCircleMapObject
-```java
-public void addCircleMapObject(CircleMapObject mapObject)
+```Objective-C
+- (void)addCircleMapObject: (NCCircleMapObject *)mapObject;
 ```
 
 Function is used for adding circle map object to the map.
@@ -96,8 +96,8 @@ Function is used for adding circle map object to the map.
  * `mapObject` — previously created circle map object.
 
 ### Function setCircleMapObjectsVisibility
-```java
-public void setCircleMapObjectsVisibility(List<CircleMapObject> mapObjects, boolean visibility)
+```Objective-C
+- (void)setCircleMapObjects: (NSArray<NCCircleMapObject *> *)mapObjects withVisibility: (bool) visibility;
 ```
 
 Function is used for changing the visibility of circle map objects.
@@ -107,18 +107,18 @@ Function is used for changing the visibility of circle map objects.
  * `visibility` — visibility status to be set.
 
 ### Function createTextureMapObject
-```java
-public TextureMapObject createTextureMapObject()
+```Objective-C
+- (NCTextureMapObject *) createTextureMapObject;
 ```
 
 Function is used for creating texture map object and getting it.
 
 ##### Return value
-[[TextureMapObject class|class-TextureMapObject]] element, which could be modified by the user.
+[[NCTextureMapObject class|class-NCTextureMapObject]] element, which could be modified by the user.
 
 ### Function addTextureMapObject
-```java
-public void addTextureMapObject(TextureMapObject mapObject)
+```Objective-C
+- (void) addTextureMapObject: (NCTextureMapObject *)mapObject;
 ```
 
 Function is used for adding texture map object to the map.
@@ -127,8 +127,8 @@ Function is used for adding texture map object to the map.
  * `mapObject` — previously created texture map object.
 
 ### Function setTextureMapObjectsVisibility
-```java
-public void setTextureMapObjectsVisibility(List<TextureMapObject> mapObjects, boolean visibility)
+```Objective-C
+- (void)setTextureMapObjects: (NSArray<NCTextureMapObject *> *)mapObjects withVisibility: (bool) visibility;
 ```
 
 Function is used for changing the visibility of texture map objects.
@@ -138,18 +138,18 @@ Function is used for changing the visibility of texture map objects.
  * `visibility` — visibility status to be set.
 
 ### Function createLineMapObject
-```java
-public LineMapObject createLineMapObject()
+```Objective-C
+- (NCLineMapObject *) createLineMapObject;
 ```
 
 Function is used for creating line map object and getting it.
 
 ##### Return value
-[[LineMapObject class|class-LineMapObject]] element, which could be modified by the user.
+[[NCLineMapObject class|class-NCLineMapObject]] element, which could be modified by the user.
 
 ### Function addLineMapObject
-```java
-public void addLineMapObject(LineMapObject mapObject)
+```Objective-C
+- (void)addLineMapObject: (NCLineMapObject *)mapObject;
 ```
 
 Function is used for adding line map object to the map.
@@ -158,8 +158,8 @@ Function is used for adding line map object to the map.
  * `mapObject` — previously created line map object.
 
 ### Function setLineMapObjectsVisibility
-```java
-public void setLineMapObjectsVisibility(List<LineMapObject> mapObjects, boolean visibility)
+```Objective-C
+- (void)setLineMapObjects: (NSArray<NCLineMapObject *> *)mapObjects withVisibility: (bool) visibility;
 ```
 
 Function is used for changing the visibility of line map objects.
@@ -169,18 +169,18 @@ Function is used for changing the visibility of line map objects.
  * `visibility` — visibility status to be set.
 
 ### Function screenToMetricCoordinates
-```java
-public Point screenToMetricCoordinates(Point screenPoint)
+```Objective-C
+- (NCPoint *) screenToMetricCoordinates: (NCPoint *) point;
 ```
 
 Function is used for converting screen coordinates to the metric coordinates.
 
 ##### Parameters
- * `screenPoint` — point on the map in screen coordinates.
+ * `point` — point on the map in screen coordinates.
 
 ### Function setBackgroundColor
-```java
-public void setBackgroundColor(float red, float green, float blue, float alpha)
+```Objective-C
+- (void) setBackgroundColor: (float) read green: (float) green blue: (float) blue alpha: (float) alpha;
 ```
 
 Function is used for setting the background color of screen.
@@ -192,41 +192,41 @@ Function is used for setting the background color of screen.
  * `alpha` — alpha color in range 0..1.
 
 ### Function setMaxScale
-```java
-public void setMaxScale(float value)
+```Objective-C
+- (void) setMaxScale: (float) scale;
 ```
 
 Function is used for setting the maximum scale value.
 
 ##### Parameters
- * `value` — maximum scale value. Default value is 100.
+ * `scale` — maximum scale value. Default value is 100.
 
 ### Function setMinScale
-```java
-public void setMinScale(float value)
+```Objective-C
+- (void) setMinScale: (float) scale;
 ```
 
 Function is used for setting the minimum scale value.
 
 ##### Parameters
- * `value` — minimum scale value. Default value is 1.
+ * `scale` — minimum scale value. Default value is 1.
 
 ### Function setZoomScale
-```java
-public void setZoomScale(float value)
+```Objective-C
+- (void) setZoomScale: (float) scale;
 ```
 
 Function is used for setting current scale value.
 
 ##### Parameters
- * `value` — current scale value. Number should be in the range of minimum and maximum scale values.
+ * `scale` — current scale value. Number should be in the range of minimum and maximum scale values.
 
 ### Function attachToPosition
-```java
-public void attachToPosition(boolean value)
+```Objective-C
+- (void) attachToPosition: (bool) status;
 ```
 
 Function is used for attaching the screen movements to the user position.
 
 ##### Parameters
- * `value` — if value set to true, screen will be attached to the user position and will move regarding it.
+ * `status` — if value set to true, screen will be attached to the user position and will move regarding it.
