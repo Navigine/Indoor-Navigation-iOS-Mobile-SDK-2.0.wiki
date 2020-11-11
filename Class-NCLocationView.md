@@ -1,4 +1,16 @@
-NCLocationView class is used for showing the map and its elements on the device screen
+NCLocationView class is used for showing the map and its elements on the device screen.
+
+```Objective-C
+@interface NCLocationView : UIView
+
+@property (weak, nonatomic, nullable) id<NCGestureRecognizerDelegate> gestureDelegate;
+
+@end
+```
+
+## Public fields
+
+* `gestureDelegate` - gesture delegate is used for realising[[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]] which will be used for working with handled gestures.
 
 ## Public methods
 
