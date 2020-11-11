@@ -54,7 +54,7 @@ NCLocationView class is used for showing the map and its elements on the device 
 
 ## Public fields
 
-* `gestureDelegate` - gesture delegate is used for realising[[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]] which will be used for working with handled gestures.
+* `gestureDelegate` - gesture delegate is used for realising [[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]] which will be used for working with handled gestures.
 
 ## Public methods
 
