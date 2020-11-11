@@ -72,7 +72,7 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class NCLocationView|Class-NCLocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
-** [[NCGestureRecognizerDelegate|Delegate-NCGestureRecognizerDelegate]]** delegate is used for overriding response to handled gestures.
+**[[NCGestureRecognizerDelegate|Delegate-NCGestureRecognizerDelegate]]** delegate is used for overriding response to handled gestures.
 
 **[[Class NCCircleMapObject|Class-NCCircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
