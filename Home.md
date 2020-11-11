@@ -70,7 +70,7 @@ name, uuid, guid, alias, point, etc.
 
 ## Location View classes
 
-**[[Class NCLocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
+**[[Class NCLocationView|Class-NCLocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
 **[[Class NCCircleMapObject|Class-NCCircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
