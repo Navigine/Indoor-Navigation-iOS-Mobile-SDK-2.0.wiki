@@ -5,6 +5,50 @@ NCLocationView class is used for showing the map and its elements on the device 
 
 @property (weak, nonatomic, nullable) id<NCGestureRecognizerDelegate> gestureDelegate;
 
+- (NCCircleMapObject *) createCircleMapObject;
+
+- (void)addCircleMapObject: (NCCircleMapObject *)mapObject;
+
+- (void)setCircleMapObjects: (NSArray<NCCircleMapObject *> *)mapObjects withVisibility: (bool) visibility;
+
+- (nullable NCCircleMapObject *) getObjectAt: (NCPoint *)point;
+
+- (NCLineMapObject *) createLineMapObject;
+
+- (void)addLineMapObject: (NCLineMapObject *)mapObject;
+
+- (void)setLineMapObjects: (NSArray<NCLineMapObject *> *)mapObjects withVisibility: (bool) visibility;
+
+- (NCTextureMapObject *) createTextureMapObject;
+
+- (void) addTextureMapObject: (NCTextureMapObject *)mapObject;
+
+- (void)setTextureMapObjects: (NSArray<NCTextureMapObject *> *)mapObjects withVisibility: (bool) visibility;
+
+- (NCPoint *) screenToMetricCoordinates: (NCPoint *) point;
+
+- (void) setSublocation: (int) sublocationId;
+
+- (void) setTargetPoint: (NCPoint *) point;
+
+- (void) showBeacons: (bool) visibility;
+
+- (void) showEddystones: (bool) visibility;
+
+- (void) showWifis: (bool) visibility;
+
+- (void) showVenues: (bool) visibility;
+
+- (void) setBackgroundColor: (float) red green: (float) green blue: (float) blue alpha: (float) alpha;
+
+- (void) setMaxScale: (float) scale;
+
+- (void) setMinScale: (float) scale;
+
+- (void) setZoomScale: (float) scale;
+
+- (void) attachToPosition: (bool) status;
+
 @end
 ```
 
