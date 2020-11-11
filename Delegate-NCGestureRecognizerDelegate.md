@@ -24,8 +24,6 @@ NCGestureRecognizerDelegate delegate is used for overriding response to the hand
         recognizer:(UIGestureRecognizer *)recognizer
         shouldRecognizePinchGesture:(CGPoint)location;
 
-- (CGPoint)pinchFocus:(NCLocationView *)view recognizer:(UIGestureRecognizer *)recognizer;
-
 - (void)locationView:(NCLocationView *)view
         recognizer:(UIGestureRecognizer *)recognizer
         didRecognizeSingleTapGesture:(CGPoint)location;
