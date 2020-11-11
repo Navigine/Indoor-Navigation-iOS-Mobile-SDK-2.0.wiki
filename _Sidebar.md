@@ -21,7 +21,7 @@
  * [[NCEddystone|Class-NCEddystone]]
  * [[NCWifi|Class-NCWifi]]
  * [[NCLocationView|Class-NCLocationView]]
- * [[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]]
+ * [[NCGestureRecognizerDelegate|Delegate-NCGestureRecognizerDelegate]]
  * [[NCCircleMapObject|Class-NCCircleMapObject]]
  * [[NCLineMapObject|Class-NCLineMapObject]]
  * [[NCTextureMapObject|Class-NCTextureMapObject]]
