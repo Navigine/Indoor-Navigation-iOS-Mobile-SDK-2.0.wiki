@@ -41,6 +41,27 @@ Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 
 ## Public methods
 
+### Function getElevationGraph
+```Objective-C
+- (nullable NCElevationGraph *)getElevationGraph:(nonnull NSString *)tag;
+```
+Function is used for getting elevation graph by tag.
+
+##### Parameters
+ * `tag` — the elevation graph tag.
+
+##### Return value
+The [[NCElevationGraph|Class-NCElevationGraph]] of the current location.
+
+### Function getGraphTags
+```Objective-C
+- (nonnull NSArray<NSString *> *)getGraphTags;
+```
+Function is used for getting graph tags, like default, alternative, etc.
+
+##### Return value
+Array of names of graph tags.
+
 ### Function getSublocationById
 ```Objective-C
 - (nullable NCSublocation *)getSublocationById:(int32_t)id;
