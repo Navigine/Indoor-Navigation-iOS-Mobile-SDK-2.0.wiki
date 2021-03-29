@@ -7,6 +7,10 @@ Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 ```Objective-C
 @interface NCLocation : NSObject
 
+- (nullable NCElevationGraph *)getElevationGraph:(nonnull NSString *)tag;
+
+- (nonnull NSArray<NSString *> *)getGraphTags;
+
 - (nullable NCSublocation *)getSublocationById:(int32_t)id;
 
 - (nullable NCCategory *)getCategoryById:(int32_t)id;
