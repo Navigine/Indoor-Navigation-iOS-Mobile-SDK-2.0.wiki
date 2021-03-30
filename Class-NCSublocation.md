@@ -11,6 +11,8 @@ Referenced from: [[NCLocation|Class-NCLocation]].
 
 - (nonnull NCGlobalPoint *)localToGlobal:(nonnull NCLocationPoint *)localPoint;
 
+- (nullable NCGraph *)getGraph:(nonnull NSString *)tag;
+
 - (nullable NCVenue *)getVenueById:(int32_t)id;
 
 - (nullable NCZone *)getZoneById:(int32_t)id;
@@ -89,6 +91,20 @@ to the local sublocation coordinates (x and y) using the geographic binding of t
 ##### Return value
 
 The location point within the sublocation corresponding to the specified global point.
+
+### Function getGraph
+```Objective-C
+- (nullable NCGraph *)getGraph:(nonnull NSString *)tag;
+```
+
+Function is used for getting graph of the sublimation by tag.
+
+##### Parameters
+ * `tag ` — the graph's tag.
+
+##### Return value
+
+The `NCGraph` element of the sublocation.
 
 ### Function getVenueById
 ```Objective-C
