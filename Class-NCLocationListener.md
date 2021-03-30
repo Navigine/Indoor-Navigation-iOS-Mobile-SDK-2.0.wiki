@@ -7,7 +7,7 @@ Referenced from: [[NCLocationManager|Class-NCLocationManager]].
 
 - (void)onLocationLoaded:(nullable NCLocation *)location;
 
-- (void)onUploadProgress:(int32_t)received
+- (void)onDownloadProgress:(int32_t)received
                    total:(int32_t)total;
 
 - (void)onLocationFailed:(nullable NSError *)error;
