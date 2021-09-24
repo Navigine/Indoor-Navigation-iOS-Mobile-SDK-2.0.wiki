@@ -4,7 +4,7 @@ To start using Navigation library in your project you should do the following st
 Register on http://client.navigine.com, create a location and get your personal security key in the profile (it has the form 16 hexadecimal digits: `XXXX-XXXX-XXXX-XXXX`).
 
 ##### Step 2
-Download [[framework|..\/tree/main/Frameworks/]] , unzip it and add it to the your project. 
+Download (framework)[../tree/main/Frameworks/] , unzip it and add it to the your project. 
 
 ##### Step 3
 Set your user hash and server and get instance of Navigine SDK:
