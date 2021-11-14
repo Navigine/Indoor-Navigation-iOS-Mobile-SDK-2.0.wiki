@@ -70,16 +70,15 @@ name, uuid, guid, alias, point, etc.
 
 ## Location View classes
 
-**[[Class NCLocationView|Class-NCLocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
+**[[Class LocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
-**[[NCGestureRecognizerDelegate|Delegate-NCGestureRecognizerDelegate]]** delegate is used for overriding response to handled gestures.
+**[[Class CircleMapObject|Class-CircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
-**[[Class NCCircleMapObject|Class-NCCircleMapObject]]** is used for displaying the circle objects on map with different styles.
+**[[Class PolyLineMapObject|Class-PolyLineMapObject]]** is used for displaying the poly-line objects on map with different styles.
 
-**[[Class NCLineMapObject|Class-NCLineMapObject]]** is used for displaying the poly-line objects on map with different styles.
+**[[Class IconMapObject|Class-IconMapObject]]** is used for displaying the image objects on map with different styles.
 
-**[[Class NCTextureMapObject|Class-NCTextureMapObject]]** is used for displaying the image objects on map with different styles.
-
+**[[Class TouchInput|Class-TouchInput]]** is used for interacting with gestures and touches.
 ## Listeners
 
 **[[NCLocationListListener|Class-NCLocationListListener]]** is used for notifying user about new [[NCLocationInfo|Class-NCLocationInfo]] list loaded from server.
