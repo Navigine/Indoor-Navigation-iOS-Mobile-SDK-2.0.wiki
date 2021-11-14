@@ -40,73 +40,13 @@ NCLocationView class is used for showing the map and its elements on the device 
 
 ### Function setSublocation
 ```Objective-C
-- (void) setSublocation: (int) sublocationId;
+- (void) setSublocationId: (int) sublocationId;
 ```
 
 Function sets the sublocation for current downloaded and set location.
 
 ##### Parameters
  * `sublocationId` — id of the sublocation.
-
-### Function showBeacons
-```Objective-C
-- (void) showBeacons: (bool) visibility;
-```
-
-Function is used for showing and hiding all the beacons on the map.
-
-##### Parameters
- * `visibility` — visibility status of beacons.
-
-### Function showEddystones
-```Objective-C
-- (void) showEddystones: (bool) visibility;
-```
-
-Function is used for showing and hiding all the eddystones on the map.
-
-##### Parameters
- * `visibility` — visibility status of eddystones.
-
-### Function showWifis
-```Objective-C
-- (void) showWifis: (bool) visibility;
-```
-
-Function is used for showing and hiding all the wifi elements on the map.
-
-##### Parameters
- * `visibility` — visibility status of wifi elements.
-
-### Function showVenues
-```Objective-C
-- (void) showVenues: (bool) visibility;
-```
-
-Function is used for showing and hiding all the venues on the map.
-
-##### Parameters
- * `visibility` — visibility status of venues.
-
-### Function setTargetPoint
-```Objective-C
-- (void) setTargetPoint: (NCPoint *) point;
-```
-
-Function is used for setting the target point on the map for making the route.
-
-##### Parameters
- * `point` — point on the map in screen coordinates.
-
-### Function getObjectAt
-```Objective-C
-- (nullable NCCircleMapObject *) getObjectAt: (NCPoint *)point;
-```
-
-Function is used for getting circle map object at screen point.
-
-##### Parameters
- * `point` — point on the map in screen coordinates.
 
 ##### Return value
 [[NCCircleMapObject class|class-NCCircleMapObject]] element.
