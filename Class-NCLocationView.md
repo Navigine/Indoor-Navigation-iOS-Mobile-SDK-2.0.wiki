@@ -3,51 +3,31 @@ NCLocationView class is used for showing the map and its elements on the device 
 ```Objective-C
 @interface NCLocationView : UIView
 
-@property (weak, nonatomic, nullable) id<NCGestureRecognizerDelegate> gestureDelegate;
+- (instancetype)initWithFrame:(CGRect)frame;
 
-- (NCCircleMapObject *) createCircleMapObject;
+- (void) setSublocationId: (int) sublocationId;
 
-- (void)addCircleMapObject: (NCCircleMapObject *)mapObject;
+- (NCCircleMapObject *) addCircleMapObject;
 
-- (void)setCircleMapObjects: (NSArray<NCCircleMapObject *> *)mapObjects withVisibility: (bool) visibility;
+- (bool) removeCircleMapObject: (NCCircleMapObject *) circleMapObject;
 
-- (nullable NCCircleMapObject *) getObjectAt: (NCPoint *)point;
+- (NCIconMapObject *) addIconMapObject;
 
-- (NCLineMapObject *) createLineMapObject;
+- (bool) removeIconMapObject: (NCIconMapObject *) iconMapObject;
 
-- (void)addLineMapObject: (NCLineMapObject *)mapObject;
+- (NCPolylineMapObject *) addPolylineMapObject;
 
-- (void)setLineMapObjects: (NSArray<NCLineMapObject *> *)mapObjects withVisibility: (bool) visibility;
+- (bool) removePolylineMapObject: (NCPolylineMapObject *) polylineMapObject;
 
-- (NCTextureMapObject *) createTextureMapObject;
+- (void) requestRender;
 
-- (void) addTextureMapObject: (NCTextureMapObject *)mapObject;
+- (void)pickMapObjectAt:(CGPoint)viewPosition;
 
-- (void)setTextureMapObjects: (NSArray<NCTextureMapObject *> *)mapObjects withVisibility: (bool) visibility;
+@property (assign, nonatomic) CGFloat minZoomFactor;
 
-- (NCPoint *) screenToMetricCoordinates: (NCPoint *) point;
+@property (assign, nonatomic) CGFloat maxZoomFactor;
 
-- (void) setSublocation: (int) sublocationId;
-
-- (void) setTargetPoint: (NCPoint *) point;
-
-- (void) showBeacons: (bool) visibility;
-
-- (void) showEddystones: (bool) visibility;
-
-- (void) showWifis: (bool) visibility;
-
-- (void) showVenues: (bool) visibility;
-
-- (void) setBackgroundColor: (float) red green: (float) green blue: (float) blue alpha: (float) alpha;
-
-- (void) setMaxScale: (float) scale;
-
-- (void) setMinScale: (float) scale;
-
-- (void) setZoomScale: (float) scale;
-
-- (void) attachToPosition: (bool) status;
+@property (assign, nonatomic) CGFloat zoomFactor;
 
 @end
 ```
