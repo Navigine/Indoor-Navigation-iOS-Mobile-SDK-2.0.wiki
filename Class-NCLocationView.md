@@ -21,8 +21,6 @@ NCLocationView class is used for showing the map and its elements on the device 
 
 - (void) requestRender;
 
-- (void)pickMapObjectAt:(CGPoint)viewPosition;
-
 @property (assign, nonatomic) CGFloat minZoomFactor;
 
 @property (assign, nonatomic) CGFloat maxZoomFactor;
@@ -122,107 +120,28 @@ Function is used for removing polyline map object from location view
 * `false` - if smth was wrong
 
 
+### Function getZoomFactor / setZoomFactor
+ZoomFactor — pixels per meter parameter how to scale location view
 
-
-
-
-
-
-
-### Function createTextureMapObject
 ```Objective-C
-- (NCTextureMapObject *) createTextureMapObject;
+- (float) getZoomFactor;
 ```
 
-Function is used for creating texture map object and getting it.
+Function is used for getting current zoom factor of location view
 
 ##### Return value
-[[NCTextureMapObject class|class-NCTextureMapObject]] element, which could be modified by the user.
+`float` - current zoom factor
 
-### Function addTextureMapObject
 ```Objective-C
-- (void) addTextureMapObject: (NCTextureMapObject *)mapObject;
+- (void) setZoomFactor: (float) zoomFactor;
 ```
 
-Function is used for adding texture map object to the map.
+Set zoom factor of the location view
 
 ##### Parameters
- * `mapObject` — previously created texture map object.
+ * `zoomFactor` — pixels per meter value
+====
 
-### Function setTextureMapObjectsVisibility
-```Objective-C
-- (void)setTextureMapObjects: (NSArray<NCTextureMapObject *> *)mapObjects withVisibility: (bool) visibility;
-```
-
-Function is used for changing the visibility of texture map objects.
-
-##### Parameters
- * `mapObjects` — list of texture map objects added to the map.
- * `visibility` — visibility status to be set.
-
-### Function createLineMapObject
-```Objective-C
-- (NCLineMapObject *) createLineMapObject;
-```
-
-Function is used for creating line map object and getting it.
-
-##### Return value
-[[NCLineMapObject class|class-NCLineMapObject]] element, which could be modified by the user.
-
-### Function addLineMapObject
-```Objective-C
-- (void)addLineMapObject: (NCLineMapObject *)mapObject;
-```
-
-Function is used for adding line map object to the map.
-
-##### Parameters
- * `mapObject` — previously created line map object.
-
-### Function setLineMapObjectsVisibility
-```Objective-C
-- (void)setLineMapObjects: (NSArray<NCLineMapObject *> *)mapObjects withVisibility: (bool) visibility;
-```
-
-Function is used for changing the visibility of line map objects.
-
-##### Parameters
- * `mapObjects` — list of line map objects added to the map.
- * `visibility` — visibility status to be set.
-
-### Function screenToMetricCoordinates
-```Objective-C
-- (NCPoint *) screenToMetricCoordinates: (NCPoint *) point;
-```
-
-Function is used for converting screen coordinates to the metric coordinates.
-
-##### Parameters
- * `point` — point on the map in screen coordinates.
-
-### Function setBackgroundColor
-```Objective-C
-- (void) setBackgroundColor: (float) read green: (float) green blue: (float) blue alpha: (float) alpha;
-```
-
-Function is used for setting the background color of screen.
-
-##### Parameters
- * `red` — red color in range 0..1.
- * `green` — green color in range 0..1.
- * `blue` — blue color in range 0..1.
- * `alpha` — alpha color in range 0..1.
-
-### Function setMaxScale
-```Objective-C
-- (void) setMaxScale: (float) scale;
-```
-
-Function is used for setting the maximum scale value.
-
-##### Parameters
- * `scale` — maximum scale value. Default value is 100.
 
 ### Function setMinScale
 ```Objective-C
