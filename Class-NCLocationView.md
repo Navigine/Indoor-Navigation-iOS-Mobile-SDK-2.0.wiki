@@ -140,35 +140,3 @@ Set zoom factor of the location view
 
 ##### Parameters
  * `zoomFactor` — pixels per meter value
-====
-
-
-### Function setMinScale
-```Objective-C
-- (void) setMinScale: (float) scale;
-```
-
-Function is used for setting the minimum scale value.
-
-##### Parameters
- * `scale` — minimum scale value. Default value is 1.
-
-### Function setZoomScale
-```Objective-C
-- (void) setZoomScale: (float) scale;
-```
-
-Function is used for setting current scale value.
-
-##### Parameters
- * `scale` — current scale value. Number should be in the range of minimum and maximum scale values.
-
-### Function attachToPosition
-```Objective-C
-- (void) attachToPosition: (bool) status;
-```
-
-Function is used for attaching the screen movements to the user position.
-
-##### Parameters
- * `status` — if value set to true, screen will be attached to the user position and will move regarding it.
