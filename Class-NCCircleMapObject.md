@@ -17,7 +17,7 @@ Function sets the position of circle object on the map.
 ##### Return value
 * `true` if success `false` if smth was wrong
 
-```java
+```Objective-C
 - (BOOL)setPositionAnimated:(nonnull NCLocationPoint *)point
                    duration:(float)duration
                        type:(NCAnimationType)type;
@@ -35,7 +35,7 @@ Function sets the position of circle object on the map with animation
 
 
 ### Function setRadius
-```java
+```Objective-C
 - (BOOL)setRadius:(float)radius;
 ```
 
@@ -45,13 +45,13 @@ Function sets the radius of circle object.
  * `radius` — radius of the circle object in meters
 
 ### Function setVisible
-```java
+```Objective-C
 - (BOOL)setVisible:(BOOL)visible;
 ```
 Function is used for setting the visibility of circle object on the map.
 
 ### Function setColor
-```java
+```Objective-C
 - (BOOL)setColor:(float)red
            green:(float)green
             blue:(float)blue
