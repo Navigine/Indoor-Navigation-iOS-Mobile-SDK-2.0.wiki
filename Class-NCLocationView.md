@@ -48,39 +48,86 @@ Function sets the sublocation for current downloaded and set location.
 ##### Parameters
  * `sublocationId` — id of the sublocation.
 
+
+### Functions addCircleMapObject / removeCircleMapObject
+```Objective-C
+- (NCCircleMapObject *) addCircleMapObject;
+```
+
+Function is used for creating circle map object on location view and getting it.
+
 ##### Return value
 [[NCCircleMapObject class|class-NCCircleMapObject]] element.
 
-### Function createCircleMapObject
+
 ```Objective-C
-- (NCCircleMapObject *) createCircleMapObject;
+- (bool) removeCircleMapObject: (NCCircleMapObject *) circleMapObject;
 ```
 
-Function is used for creating circle map object and getting it.
+Function is used for removing circle map object from location view
+
+##### Parameters
+ * `circleMapObject` — [[NCCircleMapObject class|class-NCCircleMapObject]] element.
 
 ##### Return value
-[[NCCircleMapObject class|class-NCCircleMapObject]] element, which could be modified by the user.
+* `true` - if deletion was successful
+* `false` - if smth was wrong
 
-### Function addCircleMapObject
+### Functions addIconMapObject / removeIconMapObject
 ```Objective-C
-- (void)addCircleMapObject: (NCCircleMapObject *)mapObject;
+- (NCIconMapObject *) addIconMapObject;
 ```
 
-Function is used for adding circle map object to the map.
+Function is used for creating icon map object on location view and getting it.
 
-##### Parameters
- * `mapObject` — previously created circle map object.
+##### Return value
+[[NCIconMapObject class|class-NCIconMapObject]] element.
 
-### Function setCircleMapObjectsVisibility
+
 ```Objective-C
-- (void)setCircleMapObjects: (NSArray<NCCircleMapObject *> *)mapObjects withVisibility: (bool) visibility;
+- (bool) removeIconMapObject: (NCIconMapObject *) iconMapObject;
 ```
 
-Function is used for changing the visibility of circle map objects.
+Function is used for removing icon map object from location view
 
 ##### Parameters
- * `mapObjects` — list of circle map objects added to the map.
- * `visibility` — visibility status to be set.
+ * `iconMapObject` — [[NCIconMapObject class|class-NCIconMapObject]] element.
+
+##### Return value
+* `true` - if deletion was successful
+* `false` - if smth was wrong
+
+### Functions addPolylineMapObject / removePolylineMapObject
+```Objective-C
+- (NCPolylineMapObject *) addPolylineMapObject;
+```
+
+Function is used for creating polyline map object on location view and getting it.
+
+##### Return value
+[[NCPolylineMapObject class|class-NCPolylineMapObject]] element.
+
+
+```Objective-C
+- (bool) removePolylineMapObject: (NCPolylineMapObject *) polylineMapObject;
+```
+
+Function is used for removing polyline map object from location view
+
+##### Parameters
+ * `polylineMapObject` — [[NCPolylineMapObject class|class-NCPolylineMapObject]] element.
+
+##### Return value
+* `true` - if deletion was successful
+* `false` - if smth was wrong
+
+
+
+
+
+
+
+
 
 ### Function createTextureMapObject
 ```Objective-C
