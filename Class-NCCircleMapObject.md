@@ -4,76 +4,55 @@ Referenced from: [[NCLocationView|Class-NCLocationView]].
 
 ## Public methods
 
-### Function setPosition
+### Functions setPosition / setPositionAnimated
 ```Objective-C
-- (void)setPosition:(nonnull NCPoint *)point;
+- (boolean)setPosition:(nonnull LocationPoint *)point;
 ```
 
 Function sets the position of circle object on the map.
 
 ##### Parameters
- * `point` — x and y metric coordinates.
-
-### Function getPosition
-```Objective-C
-- (nonnull NCPoint *)getPosition;
-```
-
-Function returns the position of circle object on the map.
+ * `point` — location point in metric coordinates.
 
 ##### Return value
-X and y metric coordinates of circle object.
+* `true` if success `false` if smth was wrong
+
+```java
+- (BOOL)setPositionAnimated:(nonnull NCLocationPoint *)point
+                   duration:(float)duration
+                       type:(NCAnimationType)type;
+```
+
+Function sets the position of circle object on the map with animation
+
+##### Parameters
+ * `point` — location point in metric coordinates.
+ * `duration` — animation duration in sec
+ * `type` — [[NCAnimationType|NCAnimationType]] type of animation
+
+##### Return value
+* `true` if success `false` if smth was wrong
+
 
 ### Function setRadius
-```Objective-C
-- (void)setRadius:(float)radius;
+```java
+- (BOOL)setRadius:(float)radius;
 ```
 
 Function sets the radius of circle object.
 
 ##### Parameters
- * `radius` — radius of the circle object on map, should be evaluated considering the fact that location view's width is from -1 to 1.
+ * `radius` — radius of the circle object in meters
 
-### Function getRadius
-```Objective-C
-- (float)getRadius;
+### Function setVisible
+```java
+- (BOOL)setVisible:(BOOL)visible;
 ```
-
-Function returns the radius of circle object.
-
-##### Return value
-Radius of the circle map object.
-
-### Function setData
-```Objective-C
-- (void)setData:(nonnull NSData *)data;
-```
-
-Function sets the data for circle map object which could be used for distinguishing different objects on map.
-
-##### Parameters
- * `data` — byte array of data.
-
-### Function getData
-```Objective-C
-- (nonnull NSData *)getData;
-```
-
-Function returns the data attached to the circle object.
-
-##### Return value
-Byte array of data.
-
-### Function setEnabled
-```Objective-C
-- (void)setEnabled:(BOOL)visibility;
-```
-
 Function is used for setting the visibility of circle object on the map.
 
 ### Function setColor
-```Objective-C
-- (void)setColor:(float)red
+```java
+- (BOOL)setColor:(float)red
            green:(float)green
             blue:(float)blue
            alpha:(float)alpha;
