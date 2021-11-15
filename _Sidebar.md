@@ -24,7 +24,6 @@
  * [[NCGestureRecognizerDelegate|Delegate-NCGestureRecognizerDelegate]]
  * [[NCCircleMapObject|Class-NCCircleMapObject]]
  * [[NCLineMapObject|Class-NCLineMapObject]]
- * [[NCTextureMapObject|Class-NCTextureMapObject]]
  * [[NCLocationListListener|Class-NCLocationListListener]]
  * [[NCLocationListener|Class-NCLocationListener]]
  * [[NCPositionListener|Class-NCPositionListener]]
