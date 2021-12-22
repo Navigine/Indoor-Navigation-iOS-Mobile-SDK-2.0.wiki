@@ -144,3 +144,15 @@ Set zoom factor of the location view
 
 ##### Parameters
  * `zoomFactor` — pixels per meter value
+
+
+### Functions pickMapObjectAt
+```Objective-C
+- (void)pickMapObjectAt:(CGPoint)viewPosition;
+```
+
+Function is used for picking map object on location view.
+Results will be returned in a callback to the object set by [[pickListener|https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/Class-LocationViewController#function-setpicklistener]]
+
+##### Parameters
+ * `viewPosition` — position in the view to pick from, in logical pixels.
