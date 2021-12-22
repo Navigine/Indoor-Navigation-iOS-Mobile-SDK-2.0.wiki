@@ -26,7 +26,7 @@ Function is used for removing previously added [[NCLocationListener|Class-NCLoca
 
 ### Function setLocation
 ```Objective-C
-- (void)setLocation:(int32_t)locationId;
+- (void)setLocationId:(int32_t)locationId;
 ```
 
 Function is used for setting current location, which will be downloaded from server or from storage, if it was downloaded before.
@@ -34,7 +34,7 @@ Function is used for setting current location, which will be downloaded from ser
 ##### Parameters
  * `locationId ` — id of [[NCLocation|Class-NCLocation]] class element, which could be took from [[NCLocationInfo|Class-NCLocationInfo]].
 
-### Function getLocation
+### Function getLocationId
 ```Objective-C
 - (int32_t)getLocationId;
 ```
