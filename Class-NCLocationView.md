@@ -27,12 +27,16 @@ NCLocationView class is used for showing the map and its elements on the device 
 
 @property (assign, nonatomic) CGFloat zoomFactor;
 
+@property (weak, nonatomic, nullable) id<NCPickListener> pickListener;
+
 @end
 ```
 
 ## Public fields
 
 * `gestureDelegate` - gesture delegate is used for realising [[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]] which will be used for working with handled gestures.
+
+* `pickListener` - gesture delegate is used for [[NCGestureRecognizerDelegate delegate|Delegate-NCGestureRecognizerDelegate]] which will be used for delivering picking results.
 
 ## Public methods
 
