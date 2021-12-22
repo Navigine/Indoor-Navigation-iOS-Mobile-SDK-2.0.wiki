@@ -24,7 +24,7 @@ Function is used for removing previously added [[NCLocationListener|Class-NCLoca
 ##### Parameters
  * `listener` — [[NCLocationListener|Class-NCLocationListener]] class element.
 
-### Function setLocation
+### Function setLocationId
 ```Objective-C
 - (void)setLocationId:(int32_t)locationId;
 ```
