@@ -15,7 +15,7 @@ Set your user hash and server and get instance of Navigine SDK:
 var mNavigineSdk: NCNavigineSdk?
 
 NCNavigineSdk.setUserHash(mUserHash) // your user hash from the server
-NCNavigineSdk.setServer(mLocationServer) // your server url (by default `https://api.navigine.com`)
+NCNavigineSdk.setServer(mLocationServer) // your server url (by default `https://ips.navigine.com`)
 mNavigineSdk = NCNavigineSdk.getInstance()
 ```
 
