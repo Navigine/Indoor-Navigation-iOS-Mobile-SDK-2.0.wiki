@@ -14,9 +14,9 @@ Set your user hash and server and get instance of Navigine SDK:
 
 var mNavigineSdk: NCNavigineSdk?
 
-NCNavigineSdk.setUserHash(mUserHash) // your user hash from the server
-NCNavigineSdk.setServer(mLocationServer) // your server url (by default `https://ips.navigine.com`)
 mNavigineSdk = NCNavigineSdk.getInstance()
+mNavigineSdk?.setServer(serverUrl) // your user hash from the server
+mNavigineSdk?.setUserHash(userHash) // your server url (by default `https://ips.navigine.com`)
 ```
 
 ##### Step 4
@@ -35,8 +35,8 @@ extension YourControllerClass: NCLocationListener {
         // do smth with location
     }
     
-    func onDownloadProgress(_ received: Int32, total: Int32) {
-        // do smth with download progress
+    func onLocationUploaded(_ locationId: Int32) { 
+        // do smth when location changes uploaded
     }
     
     func onLocationFailed(_ error: Error?) {
