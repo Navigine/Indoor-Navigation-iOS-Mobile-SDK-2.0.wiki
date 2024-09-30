@@ -1,5 +1,7 @@
 NCNavigationManager class is used for evaluating navigation and calculating users' position.
 
+Look our [tutorial](https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/wiki/NCNavigationManager-tutorial) about NCNavigationManager  usage 
+
 Referenced from: [[NCNavigineSdk|Class-NCNavigineSdk]].
 
 ## Public methods
