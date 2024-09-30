@@ -4,7 +4,7 @@ You can download [example project](Examples/Navigine-LocationManager) to try it 
 # Step 1
 Replace all user data with your own
 
-```
+```swift
     let serverUrl = "https://ips.navigine.com"
     let userHash = "0000-0000-0000-0000"
     let locationId: Int32 = 0
@@ -13,7 +13,7 @@ Replace all user data with your own
 # Step 2
 Initialize SDK by following methods
 
-```
+```swift
         //the main funcions to init Navigine SDK
         mNavigineSdk = NCNavigineSdk.getInstance()
         mNavigineSdk?.setServer(serverUrl)
@@ -27,14 +27,14 @@ Initialize SDK by following methods
 # Step 3 
 Set your location ID
 
-```
+```swift
 mLocationManager?.setLocationId(locationId)
 ```
 
 # Step 4
 Subscribe your class to the NCLocationListener
 
-```
+```swift
 extension ViewController: NCLocationListener {
     
     //this func called when new location loaded or updated from server, **don't forget to set floor** to update map on the screen
