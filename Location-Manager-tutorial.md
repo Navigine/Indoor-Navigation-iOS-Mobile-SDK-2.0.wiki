@@ -14,6 +14,10 @@ Replace all user data with your own
 Initialize SDK by following methods
 
 ```swift
+   var mNavigineSdk: NCNavigineSdk?
+   var mLocationManager: NCLocationManager?
+
+   func initSDK() {
         //the main funcions to init Navigine SDK
         mNavigineSdk = NCNavigineSdk.getInstance()
         mNavigineSdk?.setServer(serverUrl)
@@ -22,6 +26,7 @@ Initialize SDK by following methods
         //get location manager and add your class to listen updates of location manager
         mLocationManager = mNavigineSdk?.getLocationManager()
         mLocationManager?.add(self)
+    }
 ```
 
 # Step 3 
