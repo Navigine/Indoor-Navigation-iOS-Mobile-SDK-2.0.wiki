@@ -1,4 +1,4 @@
-NCAsyncRouteManager class is used for building route and tracking user direction.
+NCAsyncRouteManager class is used for class is used for evaluating route path from point to point.
 
 You can download [example project](Examples/Navigine-AsyncRouteManager) to try it on your location.
 
