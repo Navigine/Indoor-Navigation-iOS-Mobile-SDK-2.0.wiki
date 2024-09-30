@@ -1,4 +1,5 @@
 NCLocationManager class is used for downloading and working with location.
+You can look [this tutorial](https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/wiki/Location-Manager-tutorial) to learn more about using this class.
 
 Referenced from: [[NCNavigineSdk|Class-NCNavigineSdk]].
 
