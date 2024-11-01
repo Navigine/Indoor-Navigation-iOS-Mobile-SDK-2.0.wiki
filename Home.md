@@ -138,3 +138,9 @@ Navigation library works on the following iOS devices:
 
 **[[Getting Started|Getting-Started]]** page provides a short guide for starting using Navigation library
 in your own applications.
+
+[NCLocationManager tutorial](https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/wiki/Location-Manager-tutorial) page explains in detail how to work with location.
+
+[NCAsyncRouteManager tutorial](https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/wiki/NCAsyncRouteManager-tutorial) page is used for evaluating route path from point to point.
+
+[NCNavigationManager tutorial](https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/wiki/NCNavigationManager-tutorial) page for evaluating navigation and calculating users' position.
